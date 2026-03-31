@@ -1,16 +1,17 @@
-## Hi there 👋
+Hello! I'm Soumya Gupta
 
-<!--
-**soumya25bai10628-blip/soumya25bai10628-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First Year B.Tech — Computer Science Engineering [Artificial Intelligence and Machine Learning] 
+Registeration No.- 25BAI10628
+VIT Bhopal University
+Expected Graduation: 2029
 
-Here are some ideas to get you started:
+ # What I want to learn
+I'm hoping to learn programming, work on real projects, and figure out what I actually want to specialise in future.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+# What I'm Learning Right Now:-
+
+- Basics of programming
+- Digital tools and online collaboration
+- How to use GitHub (still figuring this out!)
+
